@@ -1,0 +1,22 @@
+OPTIONS QUANTLAB v0.4 — CYBER TERMINAL
+
+CHẠY LOCAL TRÊN WINDOWS
+1. Giải nén ZIP vào một thư mục mới.
+2. Double-click run-local.bat.
+3. Website mở tại http://127.0.0.1:8010/.
+4. Kiểm tra badge trên thanh đầu trang: v0.4 · CYBER.
+
+ĐƯA LÊN GITHUB PAGES
+1. Tạo repository GitHub.
+2. Giải nén ZIP và upload toàn bộ NỘI DUNG bên trong ZIP vào root repository.
+   index.html, styles.css, app.js, course-data.js, .nojekyll và assets/ phải nằm cùng cấp.
+3. Vào Settings → Pages.
+4. Chọn Deploy from a branch → branch main → folder /(root) → Save.
+5. Mở URL GitHub Pages mà GitHub cung cấp, thường có dạng:
+   https://<username>.github.io/<repository>/
+
+GitHub Pages không cần cài Python hoặc Node.js. Website dùng đường dẫn tương đối
+và đã có .nojekyll. MathJax được đóng gói local.
+
+Bản này là website học tập tĩnh. Không có live market feed, broker API hay đặt lệnh.
+Ví dụ giá và Quant Lab là mô phỏng; không phải báo giá thật.

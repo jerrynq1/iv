@@ -1,0 +1,21 @@
+OPTIONS QUANTLAB v0.4 CYBER — BUILD VALIDATION
+
+PASS | Chapter data parses | 33 chapters
+PASS | Original chapter PDF links | 33 / 33 present
+PASS | Supplementary PDFs | 6 / 6 present
+PASS | Jupyter notebooks | 7 / 7 present
+PASS | Glossary data | 225 entries
+PASS | JavaScript syntax | node --check app.js
+PASS | Course data integrity | all chapter records load in Node VM
+PASS | Formula rendering | 189 display expressions generated and parsed by MathJax TeX/AMS
+PASS | Forward variance example | corrected annualized forward volatility to 22.91%
+PASS | CSS syntax | parsed with tinycss2 without parser errors
+PASS | HTML asset references | favicon, CSS, MathJax, course data and app scripts exist
+PASS | Static HTTP smoke test | index.html, CSS, app.js and local MathJax returned HTTP 200
+PASS | Course asset references | all PDF and notebook paths resolve
+PASS | GitHub Pages structure | root index.html, relative paths and .nojekyll present
+PASS | Version indicator | v0.4 · CYBER
+
+SCOPE | Static website; no backend, login, broker connection, live options feed or realtime OI.
+SCOPE | Quant Lab prices, surface and capstone data are illustrative/synthetic.
+SCOPE | Browser end-to-end screenshot test was not completed in this build environment; validate once after deployment to the target GitHub Pages repository.

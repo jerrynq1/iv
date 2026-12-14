@@ -1,0 +1,18 @@
+OPTIONS QUANTLAB — VERSION 0.2
+
+1. Typography
+- Replaced the condensed display headline font with Segoe UI / Arial sans-serif.
+- Reduced oversized heading treatment and improved readability across the lesson view.
+
+2. Mathematical formulas
+- Added a local/offline MathJax SVG engine. No internet connection is required to typeset formulas.
+- Formula blocks now render as display equations with mathematical typography.
+- Added conversion for common Greek symbols, subscripts, superscripts, fractions, roots, sums and derivatives.
+- Applied the same formula display to the Quant Lab's pricing, Delta and P/L descriptions.
+
+3. Validation
+- JavaScript syntax check passed.
+- 33 chapter records and 262 formula blocks detected.
+- 298 generated display equations successfully parsed by MathJax with zero syntax errors.
+
+Note: Formula rendering improves presentation of the extracted source text. Verify complex or unusual equations against the linked original chapter PDF where necessary. Market data and the Volatility Surface remain synthetic in this version.

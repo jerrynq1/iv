@@ -1,0 +1,18 @@
+OPTIONS QUANTLAB — VERSION 0.3
+
+1. Formula rendering
+- Reworked the formula parser to separate explanatory Vietnamese from actual equations.
+- Inline mathematical variables and relations are typeset instead of being shown as monospace source text.
+- Chapter 2 core payoff identities are presented as aligned mathematical equations:
+  Long Call payoff and P/L; Long Put payoff and P/L; Short Call/Put P/L; break-even levels.
+- The numeric example is laid out as two expiration-price cases with explicit results.
+- Improved equation sizing, alignment, spacing, and readability.
+
+2. Confirming the correct version
+- Added a visible v0.3 · MATH badge.
+- Updated the local launcher to use port 8010, separate from older versions on port 8000.
+- Added asset version query strings to reduce stale browser-cache issues.
+
+3. Runtime
+- Static HTML/CSS/JavaScript. Python 3 local server only. Node.js is not required.
+- Bundled MathJax SVG engine; no internet connection is needed for equation rendering.

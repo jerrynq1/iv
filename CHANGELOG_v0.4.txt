@@ -1,0 +1,10 @@
+OPTIONS QUANTLAB v0.4 — CYBER
+
+- Rebuilt the visual system as a responsive cyber-style terminal.
+- Added favicon, theme metadata, local cache versioning and .nojekyll.
+- Added GitHub Pages deployment instructions; no build step or server-side component required.
+- Repaired PDF line-wrap fragments in formula blocks across the course; explanatory prose is no longer typeset as equations.
+- Improved MathJax input normalization for nested radicals, fractions, Greek variables, subscripts/superscripts, first/second derivatives and prime notation.
+- Checked 189 generated display expressions using MathJax TeX/AMS parsing.
+- Rechecked key BSM, Black-76, Greeks, forward/carry, SVI/SSVI, Breeden-Litzenberger, forward variance, Gamma-Theta and VIX formula groups.
+- Compared SSVI calendar/butterfly conditions with the included 25A errata PDF.

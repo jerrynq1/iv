@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Options QuantLab — cyber-style learning terminal for Options, Volatility and Quant Finance.">
+  <meta name="theme-color" content="#050b13">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Options QuantLab v0.4 — Options Quant Terminal</title>
+  <link rel="stylesheet" href="styles.css?v=0.4">
+</head>
+<body>
+  <div class="mobile-top"><button class="icon-btn" id="openSidebar" aria-label="Mở mục lục">☰</button><span>OPTIONS QUANT TERMINAL</span><span class="mobile-progress" id="mobileProgress">0%</span></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-head">
+        <div class="brand-mark">OQ</div>
+        <div><div class="brand-name">OPTIONS QUANTLAB</div><div class="brand-sub">OPTIONS · VOLATILITY · RESEARCH</div></div>
+        <button class="icon-btn close-side" id="closeSidebar" aria-label="Đóng">×</button>
+      </div>
+      <div class="course-progress">
+        <div class="progress-label"><span>TIẾN ĐỘ GIÁO TRÌNH</span><b id="progressPct">0%</b></div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+        <div class="progress-meta"><span id="completedCount">0 / 33 bài hoàn thành</span><span>33 CHƯƠNG</span></div>
+      </div>
+      <div class="sidebar-tabs">
+        <button class="side-tab active" data-side="roadmap">LỘ TRÌNH</button>
+        <button class="side-tab" data-side="toc">TRONG BÀI</button>
+      </div>
+      <div class="side-pane active" id="roadmapPane">
+        <div class="side-search"><span>⌕</span><input id="chapterSearch" type="search" placeholder="Tìm chương / chủ đề..."></div>
+        <div id="chapterNav" class="chapter-nav"></div>
+        <div class="side-appendices" id="appendixNav"></div>
+      </div>
+      <div class="side-pane" id="tocPane">
+        <div class="toc-kicker">MỤC LỤC BÀI ĐANG HỌC</div>
+        <div id="tocNav" class="toc-nav"><div class="empty-toc">Chọn một bài học để xem mục lục.</div></div>
+      </div>
+      <div class="side-footer">
+        <div class="example-switch"><span>Ví dụ theo</span><button class="asset-toggle active" data-asset="GC">GC</button><button class="asset-toggle" data-asset="NQ">NQ</button></div>
+        <div class="sidebar-note">DỮ LIỆU MÔ PHỎNG · KHÔNG PHẢI BÁO GIÁ LIVE</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left"><span class="topbar-dot"></span><span class="topbar-course">OPTIONS // QUANT FINANCE</span><span class="topbar-divider">/</span><span class="topbar-context" id="topContext">ACADEMY</span></div>
+        <nav class="main-tabs" aria-label="Điều hướng chính">
+          <button class="main-tab active" data-view="academy">Giáo trình</button>
+          <button class="main-tab" data-view="labs">Quant Lab</button>
+          <button class="main-tab" data-view="glossary">Thuật ngữ</button>
+          <button class="main-tab" data-view="notebooks">Notebook</button>
+        </nav>
+        <div class="topbar-actions"><span class="version-chip">v0.4 · CYBER</span><button id="themeToggle" class="theme-btn" title="Đổi giao diện">◐ <span>Giao diện</span></button></div>
+      </header>
+
+      <section id="academyView" class="view active"></section>
+      <section id="labsView" class="view"></section>
+      <section id="glossaryView" class="view"></section>
+      <section id="notebooksView" class="view"></section>
+      <footer class="app-footer"><span>OPTIONS QUANT TERMINAL</span><span>EDUCATIONAL QUANT TERMINAL · v0.4</span></footer>
+    </main>
+  </div>
+  <div id="mobileScrim" class="mobile-scrim"></div>
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], processEscapes: true },
+      svg: { fontCache: 'local' },
+      startup: { typeset: false }
+    };
+  </script>
+  <script src="assets/mathjax/tex-svg.js?v=0.4"></script>
+  <script src="course-data.js?v=0.4"></script>
+  <script src="app.js?v=0.4"></script>
+</body>
+</html>

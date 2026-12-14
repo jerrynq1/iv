@@ -1,0 +1,7 @@
+DATASET: capstone_synthetic_iv_rv.csv
+All observations are synthetically generated for education. They are NOT actual options quotes, prices, or market history.
+Features at date t use only current/past synthetic information. Target future_realized_variance_20d_ann uses returns t+1..t+20.
+synthetic_close: synthetic underlying level; daily_log_return: log return; realized_vol_20d_ann: trailing 20-observation RV, annualized variance square-root;
+atm_iv_synthetic: synthetic ATM implied volatility estimate; rr25_call_minus_put_synthetic: synthetic 25-delta call IV minus put IV;
+term_slope_synthetic: synthetic long-vs-short term-structure signal; future_realized_variance_20d_ann: forward 20-observation realized variance, annualized;
+latent_regime_for_instructor_only: hidden regime label included only for diagnostics. Do not use as a model feature.

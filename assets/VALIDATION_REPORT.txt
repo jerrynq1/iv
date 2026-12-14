@@ -1,0 +1,14 @@
+VALIDATION REPORT — REVISION 2
+
+Notebook execution: all 7 notebooks executed successfully from top to bottom with Python kernel.
+Notebook 02: SSVI checks now implement (a) monotone theta term structure, (b) lower and upper bounds on d/dtheta[theta*phi(theta)] from GJ14 Theorem 4.1, (c) both sufficient butterfly inequalities from Theorem 4.2. A finite grid is explicitly labelled diagnostic, not proof over all theta.
+Notebook 03: displays CRR European call vs analytic BSM at N=10..800 with absolute error; displays Monte Carlo estimates, standard errors, absolute errors and approximate 95% intervals for N=1,000..400,000.
+Notebook 04: includes Heston calibration design, LSV leverage relation and rough-volatility overview.
+PDF: Ch25 merged with correction appendix; FX/operational, Heston/LSV/rough-vol and real-data capstone appendices included.
+Data caveat: capstone CSV remains synthetic; real-data appendix identifies example commercial sources and explains licensing, OI lag, quote cleaning and timestamp leakage.
+
+REVISION 3
+- pdfs/25_Chuong_25.pdf regenerated (4 pages). Body text, formula box, worked examples and exercises now state the SSVI calendar condition (GJ14 Thm 4.1, lower and upper bound on d/dtheta[theta*phi]) and the butterfly sufficient conditions (Thm 4.2) correctly. "phi non-increasing" no longer appears as a requirement; it appears only in sentences stating it is NOT a theorem condition.
+- Duplicate correction appendix inside Chapter 25 removed; standalone 25A kept.
+- Ch25 worked numbers recomputed: a+b*sigma*sqrt(1-rho^2)=0.0425; power-law (eta=1,gamma=0.35,rho=-0.7): q/phi ratio 0.65 <= 3.50; butterfly cond.1 holds for theta<3.73, cond.2 for theta<=17.3; exercise 7 answer theta<7.11.
+- Notebooks unchanged in this revision.
